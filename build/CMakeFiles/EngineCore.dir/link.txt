@@ -1,0 +1,2 @@
+/usr/bin/ar qc libEngineCore.a CMakeFiles/EngineCore.dir/EngineCore/src/Vector3.cpp.o CMakeFiles/EngineCore.dir/EngineCore/src/CFrame.cpp.o CMakeFiles/EngineCore.dir/EngineCore/src/Color3.cpp.o CMakeFiles/EngineCore.dir/EngineCore/src/UDim.cpp.o CMakeFiles/EngineCore.dir/EngineCore/src/Instance.cpp.o CMakeFiles/EngineCore.dir/EngineCore/src/Reflection.cpp.o CMakeFiles/EngineCore.dir/EngineCore/src/SerializationXml.cpp.o
+/usr/bin/ranlib libEngineCore.a

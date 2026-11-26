@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG -Wl,--dependency-file=CMakeFiles/EngineTests.dir/link.d CMakeFiles/EngineTests.dir/test_main.cpp.o -o EngineTests  ../libEngineCore.a ../_deps/pugixml-build/libpugixml.a
